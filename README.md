@@ -1,281 +1,128 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=220&section=header&text=cokovali10-sketch&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%7C%20AI%20%2F%20LLM%20%7C%20Cybersecurity%20%7C%20Minecraft&descSize=18&descAlignY=60&animation=fadeIn" alt="header" />
+﻿<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:00ff88,100:00d4ff&height=160&section=header&text=NEX&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn" alt="NEX" />
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=600&color=00FF88&center=true&vCenter=true&width=680&lines=Author+of+NEX;A+programming+language+I+built+from+scratch;Compilers+%C2%B7+LLVM+%C2%B7+Systems;Rust+%C2%B7+Go+%C2%B7+Python" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=2600&pause=600&color=38BDF8&center=true&vCenter=true&width=780&lines=Hey%2C+I'm+cokovali10-sketch+%F0%9F%91%8B;I+build+systems+that+scale+%F0%9F%9A%80;AI+%2B+Security+%2B+Observability+%2B+Minecraft;Ship+real+things+%C2%B7+Measure+honestly+%C2%B7+Document+the+gaps" alt="Typing SVG" />
+<h1>NEX</h1>
+
+<p><b>Language &amp; systems engineer</b><br/>
+I build the tools I want to exist — compilers, runtimes, and the infrastructure around them.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Public%20Repos-67-00ff88?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+  <img src="https://img.shields.io/badge/Lines%20of%20Code-%7E300k-00d4ff?style=for-the-badge" alt="Lines" />
+  <img src="https://img.shields.io/badge/Tests-1800%2B-7b61ff?style=for-the-badge" alt="Tests" />
+  <img src="https://img.shields.io/badge/Languages-10-ffb020?style=for-the-badge" alt="Languages" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/cokovali10-sketch?tab=repositories"><img src="https://img.shields.io/badge/Projects-30%2B-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-  <a href="https://github.com/cokovali10-sketch?tab=followers"><img src="https://img.shields.io/github/followers/cokovali10-sketch?style=for-the-badge&color=a78bfa&label=Followers&logo=github" alt="Followers"/></a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Security%20%2B%20Scale-22c55e?style=for-the-badge&logo=rocket&logoColor=white" alt="Focus"/>
-  <img src="https://komarev.com/ghpvc/?username=cokovali10-sketch&style=for-the-badge&color=38bdf8&label=Profile+Views" alt="Profile views"/>
+<p>
+  <a href="mailto:cokovali10@gmail.com"><img src="https://img.shields.io/badge/Email-cokovali10%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/Orangeali0"><img src="https://img.shields.io/badge/Telegram-%40Orangeali0-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://cokovali10-sketch.github.io/"><img src="https://img.shields.io/badge/Website-cokovali10--sketch.github.io-00ff88?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cokovali10-sketch&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=a78bfa&text_color=e2e8f0&rank_icon=github&include_all_commits=true" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cokovali10-sketch&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=e2e8f0&langs_count=10&hide=html,css" alt="Top languages" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=cokovali10-sketch&theme=transparent&hide_border=true&stroke=38bdf8&ring=a78bfa&fire=38bdf8&currStreakLabel=e2e8f0&sideLabels=e2e8f0" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cokovali10-sketch&theme=react-dark&hide_border=true&area=true&area_color=38bdf8&color=38bdf8&line=a78bfa&point=ffffff" alt="Activity graph" />
-</p>
+</div>
 
 ---
 
-## 🧠 About Me
+## The one thing I want you to see
 
-```text
-┌─────────────────────────────────────────────────────────────────────┐
-│  Software Engineer · AI/LLM · Cybersecurity · Full-Stack · MCP     │
-│  I design and ship production-grade systems end to end.             │
-│  Multi-agent AI, SOC observability, XDR/SOAR, token optimization,  │
-│  Minecraft tooling, web platforms.                                  │
-│                                                                     │
-│  Philosophy: build real things · measure honestly · document gaps.  │
-└─────────────────────────────────────────────────────────────────────┘
+### NEX — a programming language, written from scratch
+
+NEX is a native-compiled language built in Rust: source → lexer → parser → type
+checker → NEX IR → LLVM IR → native executable. No interpreter, no transpiler,
+no wrapper around another runtime.
+
+```nex
+fn add(a: i64, b: i64) -> i64:
+    return a + b
+
+fn main():
+    var total = 0
+    var i = 1
+    while i <= 5:
+        total = total + i
+        i = i + 1
+    print(total)
+    print(add(2, 3))
 ```
 
-<table>
-<tr>
-<td width="50%">
+<p align="center">
+  <a href="https://github.com/cokovali10-sketch/NEX"><img src="https://img.shields.io/badge/Repository-NEX-00ff88?style=for-the-badge&logo=github&logoColor=white" alt="NEX repo" /></a>
+  <img src="https://img.shields.io/badge/Backend-LLVM%20IR-7b61ff?style=for-the-badge&logo=llvm&logoColor=white" alt="LLVM" />
+  <img src="https://img.shields.io/badge/Written%20in-Rust-dea584?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Tests-31%20passing-brightgreen?style=for-the-badge" alt="Tests" />
+  <img src="https://img.shields.io/badge/Status-0.1%20Language%20Foundation-f59e0b?style=for-the-badge" alt="Status" />
+</p>
 
-### 🤖 AI / LLM
-Multi-agent orchestration, MCP servers, RAG pipelines, token optimization (SOLAR), LLM scrapers, vector embeddings, prompt compression.
+| Layer | State |
+|---|---|
+| Lexer, parser, AST, diagnostics | Done |
+| Semantic analysis + type inference (core subset) | Done |
+| NEX IR, LLVM textual IR backend, native exe generation | Done |
+| CLI (`nex`), end-to-end tests, example projects | Done |
+| Generics, full stdlib, package manager, debugger, profiler, NEX Studio | Not yet |
 
-</td>
-<td width="50%">
+**Design rules I hold it to:** simple programs, native output, every supported
+feature covered by a test, and no performance or compatibility claim without a
+measurement. Status is documented in the repo, including what does not work.
 
-### 🛡️ Security
-XDR/SOAR platforms, eBPF tracing, honeypots, API fuzzing, threat detection, endpoint defense, observability (Helix).
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ⛏️ Minecraft
-World scanning, region-file analysis, NBT parsing, performance modding, Fabric/Forge mods, server tooling.
-
-</td>
-<td width="50%">
-
-### 🌐 Full-Stack
-Compose Multiplatform, FastAPI, WebGL/3D UIs, bots, dashboards, CLI tools, REST/gRPC APIs.
-
-</td>
-</tr>
-</table>
+📄 [Language spec](https://github.com/cokovali10-sketch/NEX/blob/master/specs/language.md) ·
+[Grammar](https://github.com/cokovali10-sketch/NEX/blob/master/specs/grammar.md) ·
+[Compiler architecture](https://github.com/cokovali10-sketch/NEX/blob/master/specs/compiler.md) ·
+[Roadmap](https://github.com/cokovali10-sketch/NEX/blob/master/ROADMAP.md)
 
 ---
 
-## 🛠️ Tech Stack
+## Selected work
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,go,rust,java,kotlin,ts,js,html,css,cpp,cmake,docker,kubernetes,git,github,linux,vscode,idea&theme=dark" alt="Skills" />
-  </a>
-</p>
+| Project | Language | What it is |
+|---|---|---|
+| [**NanoContainer**](https://github.com/cokovali10-sketch/NanoContainer) | Go | Linux container runtime from first principles: namespaces, cgroups v2, overlayfs, seccomp, bridge networking, 12,300+ lines |
+| [**CoreEDR**](https://github.com/cokovali10-sketch/CoreEDR) | Rust | EDR engine: YARA scanning, ML classification, encrypted quarantine, MITRE ATT&CK mapping, REST API + web UI |
+| [**SpectreShield**](https://github.com/cokovali10-sketch/SpectreShield) | Go | eBPF endpoint monitoring daemon, rootkit and behavioral detection, 24 security modules |
+| [**ThreatForge**](https://github.com/cokovali10-sketch/ThreatForge) | Python | SOC platform: network monitoring, detection rules, incident response, forensics, dashboards |
+| [**Helix**](https://github.com/cokovali10-sketch/helix) | Rust / Go / TS | SOC observability: purpose-built time-series database (WAL, memtable, SSTable) replacing ClickHouse + Prometheus |
+| [**Ghostly**](https://github.com/cokovali10-sketch/Ghostly) | Python | Cookie-less, GDPR-friendly web analytics: single binary, SQLite, 3 KB script |
+| [**glassparse-ai**](https://github.com/cokovali10-sketch/glassparse-ai) | Go | LLM-ready scraper: chaotic HTML → JSON, Markdown and embeddings with self-healing selectors |
+| [**caffeine-glass-ui**](https://github.com/cokovali10-sketch/caffeine-glass-ui) | HTML / WebGL | Interactive 3D WebGL storefront with a glassmorphism design system |
+| [**AgentMesh**](https://github.com/cokovali10-sketch/AgentMesh) | Python | Multi-agent orchestration: planner, router, layered memory, MCP tools, web panel |
+| [**WorldScanner**](https://github.com/cokovali10-sketch/WorldScanner) | Kotlin | Minecraft region-file scanner: blocks, items, entities → JSON, CSV, TXT |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/Anthropic_Claude-d97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/MCP-6b21a8?style=for-the-badge" alt="MCP"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge&logo=grpc&logoColor=white" alt="gRPC"/>
-  <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="K8s"/>
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
-</p>
+Full list → [github.com/cokovali10-sketch?tab=repositories](https://github.com/cokovali10-sketch?tab=repositories)
 
 ---
 
-## 🚀 Flagship — Helix Observatory
+## What I work with
 
-> **The largest and most ambitious project in my portfolio.** A full SOC observability
-> platform built from scratch — a custom time-series database replacing
-> ClickHouse + Prometheus, with Go ingestion, Rust storage engine, React dashboards
-> and Kubernetes deployment. **~34 000 lines** of Go, Rust and TypeScript.
-
-<p align="center">
-  <a href="https://github.com/cokovali10-sketch/helix">
-    <img src="https://img.shields.io/badge/HELIX-View%20Repository-38bdf8?style=for-the-badge&logo=github&logoColor=white" alt="Helix repo"/>
-  </a>
-  <img src="https://img.shields.io/badge/Lines-~34k-a78bfa?style=for-the-badge" alt="Lines"/>
-  <img src="https://img.shields.io/badge/Stack-Go%20%2B%20Rust%20%2B%20TypeScript-22c55e?style=for-the-badge" alt="Stack"/>
-  <img src="https://img.shields.io/badge/Status-Early%20Alpha-f59e0b?style=for-the-badge" alt="Status"/>
-</p>
-
-```mermaid
-flowchart LR
-    A[Agents<br/>Go collection] -->|events| I[Ingestion Gateway<br/>tenancy + rate limit]
-    I -->|NATS / Kafka| S[Rust TSDB<br/>WAL + Memtable + SSTable]
-    S --> Q[Query Engine<br/>PromQL-like]
-    Q --> U[Web UI<br/>React/TS dashboards]
-    S --> AL[Alerting<br/>rules + notifications]
-    AL --> U
-```
-
-| Component | Language | Lines | What it does |
-|---|---|---|---|
-| 🦀 Rust Storage Engine | Rust | ~12 000 | WAL, memtable, SSTable, compression, bloom filters |
-| 🐹 Go SDK | Go | ~7 000 | Client library |
-| 📘 TypeScript SDK | TS | ~5 500 | Browser/Node client |
-| 🌐 Web UI | TS/React | ~6 400 | Dashboards, query builder, alerting views |
-| 📡 Ingestion Gateway | Go | ~3 000 | Tenancy, per-tenant rate limits, NATS streaming |
-| 🤖 Event Agent | Go | ~2 000 | Collection with backpressure + plugin pipeline |
-| 🛠️ CLI | Go | ~2 200 | Command-line tooling |
-| 📜 API Definitions | Go | ~4 800 | gRPC + REST |
-| ☸️ Helm Charts | YAML | ~16 700 | Kubernetes deployment |
-
-> Helix replaces ClickHouse + Prometheus with a purpose-built TSDB tuned for SOC
-> workloads. Multi-tenant from day one. Plugin architecture for agents.
-> Backpressure + token-bucket rate limiting to survive bursts.
-> **Architecture is solid; implementation gaps are documented honestly.**
+| Area | Stack |
+|---|---|
+| **Languages** | Rust · Go · Python · TypeScript · Kotlin · Java · C++ · NEX |
+| **Compilers & runtimes** | LLVM IR · lexing/parsing · type systems · IR design · native codegen |
+| **Systems** | Linux namespaces, cgroups v2, eBPF, seccomp, overlayfs, syscalls |
+| **Security** | EDR/XDR, YARA, Sigma, MITRE ATT&CK, honeypots, threat detection |
+| **AI** | MCP servers, multi-agent orchestration, RAG, local models (Ollama) |
+| **Web** | WebGL/Three.js, FastAPI, aiogram, REST/gRPC, SQLite |
+| **Infra** | Docker, Kubernetes, Helm, GitHub Actions |
 
 ---
 
-## 🔥 Highlighted Projects
+## How I build
 
-<table>
-  <tr>
-    <td align="center" width="200">
-      <b>🔧 ForgeHub</b><br/>
-      <sub>Python · 25 tests</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/forgehub"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Master workshop for AI: knowledge + tool registry. 8 modules, 22 playbooks, 10 tools, MCP server, semantic search.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>🌀 MATRIX</b><br/>
-      <sub>Python · 23 tests</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/matrix"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>AI work environment: knowledge, tools, tasks, memory, simulation, eval, agents. Learning loop.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>☀️ SOLAR</b><br/>
-      <sub>Python · 45 tests</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/solar"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Token optimization layer: compression, context, semantic cache, routing, budgets. −95% context tokens.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>🛡️ Qorvex</b><br/>
-      <sub>Go + Rust</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/qorvex"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>AI code verification: SAST/DAST/SBOM, policy engine, Rust sandbox (setrlimit + Job Objects). v0.3.0.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>⚔️ ApexGuard</b><br/>
-      <sub>Go</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/ApexGuard"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Autonomous enterprise defense cluster with eBPF + AI deception.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>🕸️ AgentMesh</b><br/>
-      <sub>Python</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/AgentMesh"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Multi-agent AI orchestration: planner, router, layered memory, MCP tools.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="200">
-      <b>🛡️ AegisX</b><br/>
-      <sub>Python</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/AegisX-"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Autonomous XDR/SOAR: honeypots, eBPF, AI threat scoring.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>📄 GlassParse AI</b><br/>
-      <sub>Go</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/glassparse-ai"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>LLM-ready HTML → JSON/Markdown/embeddings scraper for RAG.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>⛏️ WorldScanner</b><br/>
-      <sub>Kotlin</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/WorldScanner"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Minecraft region-file scanner: blocks, items, entities → JSON/CSV.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>🃏 MockPulse</b><br/>
-      <sub>Go/Kotlin</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/Mockpulse"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Zero-config OpenAPI mock server with Lua scripting & chaos.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="200">
-      <b>🧠 flashcard-mcp</b><br/>
-      <sub>Python</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/flashcard-mcp"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>SM-2 spaced-repetition memory server for any AI assistant.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>☕ caffeine-glass-ui</b><br/>
-      <sub>HTML/JS</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/caffeine-glass-ui"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>Luxury 3D WebGL + Glassmorphism one-page experience.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>⚡ AgentBox</b><br/>
-      <sub>Go</sub><br/>
-      <a href="https://github.com/cokovali10-sketch/AgentBox"><img src="https://img.shields.io/badge/-View-38bdf8?style=flat-square" alt="View"/></a><br/>
-      <sub>AI-native micro-sandbox runtime, sub-ms spin-up, native MCP server.</sub>
-    </td>
-    <td align="center" width="200">
-      <b>📦 +20 more</b><br/>
-      <sub>various</sub><br/>
-      <a href="https://github.com/cokovali10-sketch?tab=repositories"><img src="https://img.shields.io/badge/-Browse%20All-38bdf8?style=flat-square" alt="Browse"/></a><br/>
-      <sub>Security, bots, Minecraft, web, CLI tools.</sub>
-    </td>
-  </tr>
-</table>
-
-> 📂 Full list: [all repositories](https://github.com/cokovali10-sketch?tab=repositories)
+- **From scratch, then compare.** I rebuild a thing to understand it — a container runtime, a TSDB, a compiler — and only then judge the standard implementation.
+- **Honest status.** Every serious repo states what works, what is partial, and what is missing. No inflated line counts, no fake benchmarks.
+- **Tested in CI.** Every repository ships a workflow; where the workflow is red, the README says so.
+- **Depth over volume.** 67 repositories is a byproduct, not a goal. The goal is that the language and its toolchain hold up.
 
 ---
 
-## 📊 GitHub Stats
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cokovali10-sketch&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=e2e8f0&langs_count=10&hide=html,css" alt="Top languages" />
-</p>
+<img src="https://streak-stats.demolab.com/?user=cokovali10-sketch&theme=transparent&hide_border=true&stroke=00ff88&ring=00ff88&fire=00d4ff&currStreakLabel=00ff88" alt="Streak" />
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=cokovali10-sketch&theme=transparent&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
-</p>
+<sub>Open to collaboration on compilers, runtimes, and systems infrastructure.</sub>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cokovali10-sketch&theme=react-dark&hide_border=true&area=true&area_color=38bdf8&color=38bdf8&line=a78bfa&point=ffffff&height=250" alt="Activity" />
-</p>
-
----
-
-## 🧭 Philosophy
-
-> **Build real things. Measure honestly. Document the gaps.**
->
-> I'd rather ship a working MVP with documented limitations than a glossy demo.
-> Every project has an honest assessment of what works and what doesn't.
-
----
-
-## 📬 Contact
-
-<p align="center">
-  <a href="https://github.com/cokovali10-sketch"><img src="https://img.shields.io/badge/GitHub-cokovali10--sketch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e3a8a,100:0f172a&height=120&section=footer" alt="footer" />
-</p>
-
-<p align="center">
-  <i>Always learning · Always building · Quality over quantity</i>
-</p>
+</div>
