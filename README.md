@@ -12,7 +12,7 @@
 I build the tools I want to exist — compilers, runtimes, and the infrastructure around them.</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Public%20Repos-60-00ff88?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+  <img src="https://img.shields.io/badge/Public%20Repos-57-00ff88?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
   <img src="https://img.shields.io/badge/Lines%20of%20Code-%7E300k-00d4ff?style=for-the-badge" alt="Lines" />
   <img src="https://img.shields.io/badge/Tests-1800%2B-7b61ff?style=for-the-badge" alt="Tests" />
   <img src="https://img.shields.io/badge/Languages-10-ffb020?style=for-the-badge" alt="Languages" />
@@ -115,7 +115,7 @@ Full list → [github.com/cokovali10-sketch?tab=repositories](https://github.com
 - **From scratch, then compare.** I rebuild a thing to understand it — a container runtime, a TSDB, a compiler — and only then judge the standard implementation.
 - **Honest status.** Every serious repo states what works, what is partial, and what is missing. No inflated line counts, no fake benchmarks.
 - **Tested in CI.** Every repository ships a workflow; where the workflow is red, the README says so.
-- **Depth over volume.** 60 repositories is a byproduct, not a goal. The goal is that the language and its toolchain hold up.
+- **Depth over volume.** 57 repositories is a byproduct, not a goal. The goal is that the language and its toolchain hold up.
 
 ---
 
