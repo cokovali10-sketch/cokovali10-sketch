@@ -42,7 +42,7 @@ I build fast, local-first engineering tools across **4 core tracks** — highlig
 
 | Project | Stack | What it does |
 |---|---|---|
-| **[Vellum](https://github.com/cokovali10-sketch/Vellum)** | `Rust` · 0 deps | Local-first Knowledge & Task OS (`v2.2.0`): Markdown + CRDT + BM25 + Kanban + typed DB + built-in MCP + Glassmorphism UI (~538 KB). |
+| **[Vellum](https://github.com/cokovali10-sketch/Vellum)** | `Rust` · 0 deps | Local-first Knowledge & Task OS (`v2.3.0`): Markdown + CRDT + BM25 + Kanban + typed DB + strict JSON-RPC MCP + Glassmorphism UI (~550 KB). |
 | **[Mockpulse](https://github.com/cokovali10-sketch/Mockpulse)** | `Kotlin` | Ultra-fast, zero-config OpenAPI mock server & traffic inspector with Lua scripting. |
 | **[Ghostly](https://github.com/cokovali10-sketch/Ghostly)** | `Python` | Privacy-first, self-hosted web analytics (no cookies, GDPR-friendly). |
 
