@@ -12,7 +12,7 @@ I build fast, local-first engineering tools across **4 core tracks** — highlig
 
 | Project | Stack | What it does |
 |---|---|---|
-| **[PRISM](https://github.com/cokovali10-sketch/PRISM)** | `Rust` · 0 deps | Universal diagnostic & security scanner (`v12.3.0`): 14 analyzers, C/Linux taint & call-graph, read-only `.zip`/`.tar`, PE/ELF/JVM `.class` AV, `cold==warm` index, 20 MCP tools (~1.26 MB). |
+| **[PRISM](https://github.com/cokovali10-sketch/PRISM)** | `Rust` · 0 deps | Universal diagnostic & security scanner (`v16.0.0`): 14 analyzers, 12 C/Linux rules + call-graph, read-only `.zip`/`.tar`, PE/ELF/Mach-O/JVM `.class` AV, Docker Compose audit, `cold==warm` index, 20 MCP tools (92/92 tests). |
 | **[SpectreShield](https://github.com/cokovali10-sketch/SpectreShield)** | `Go` | eBPF-powered EDR & behavioral threat-intelligence daemon. |
 | **[ThreatForge](https://github.com/cokovali10-sketch/ThreatForge)** | `Python` | Open-source SOC platform (10,492 lines) for network monitoring & threat intel. |
 
