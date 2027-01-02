@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 432" width="980" height="432" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="gViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+
+  <rect width="980" height="432" rx="18" fill="url(#bg7)" stroke="#1e293b" stroke-width="2" />
+  <text x="32" y="38" fill="#f8fafc" font-size="16" font-weight="800">TOP 7 FLAGSHIP REPOSITORIES</text>
+  <text x="948" y="38" fill="#64748b" font-size="12" text-anchor="end">selected from 65 public repos</text>
+  <line x1="32" y1="50" x2="948" y2="50" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Row 1: #1 PRISM, #2 MCPDiet -->
+  <g transform="translate(32, 68)">
+    <rect width="448" height="104" rx="12" fill="#111827" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="424" cy="24" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.7s" repeatCount="indefinite" />
+    </circle>
+    <text x="18" y="29" fill="#34d399" font-size="13" font-weight="700">#01  PRISM</text>
+    <text x="18" y="52" fill="#e5e7eb" font-size="12">Universal security scanner &amp; desktop UI (v41.0.0)</text>
+    <text x="18" y="72" fill="#94a3b8" font-size="11">SAST · SCA · ELF/PE/Mach-O · c-audit · YARA · MCP</text>
+    <rect x="18" y="84" width="412" height="5" rx="2.5" fill="#1f2937" />
+    <rect x="18" y="84" width="412" height="5" rx="2.5" fill="url(#gEmerald)">
+      <animate attributeName="width" values="0;412;412" keyTimes="0;0.4;1" dur="3.2s" fill="freeze" />
+    </rect>
+  </g>
+
+  <g transform="translate(500, 68)">
+    <rect width="448" height="104" rx="12" fill="#111827" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="424" cy="24" r="4" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite" />
+    </circle>
+    <text x="18" y="29" fill="#22d3ee" font-size="13" font-weight="700">#02  MCPDiet</text>
+    <text x="18" y="52" fill="#e5e7eb" font-size="12">Zero-dep MCP proxy · -94.8% Turn-1 tokens (v1.0.0)</text>
+    <text x="18" y="72" fill="#94a3b8" font-size="11">stdio + Streamable HTTP · Web UI · 19/19 tests · 647 KB</text>
+    <rect x="18" y="84" width="412" height="5" rx="2.5" fill="#1f2937" />
+    <rect x="18" y="84" width="390" height="5" rx="2.5" fill="url(#gEmerald)">
+      <animate attributeName="width" values="0;390;390" keyTimes="0;0.4;1" dur="3.4s" fill="freeze" />
+    </rect>
+  </g>
+
+  <!-- Row 2: #3 NEX, #4 IronGate -->
+  <g transform="translate(32, 188)">
+    <rect width="448" height="104" rx="12" fill="#111827" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="424" cy="24" r="4" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.3s" repeatCount="indefinite" />
+    </circle>
+    <text x="18" y="29" fill="#a78bfa" font-size="13" font-weight="700">#03  NEX</text>
+    <text x="18" y="52" fill="#e5e7eb" font-size="12">Compiled language: Rust frontend + C11 runtime</text>
+    <text x="18" y="72" fill="#94a3b8" font-size="11">Parser · IR · LSP · Studio · 0 gcc &amp; c-audit warnings</text>
+    <rect x="18" y="84" width="412" height="5" rx="2.5" fill="#1f2937" />
+    <rect x="18" y="84" width="365" height="5" rx="2.5" fill="url(#gViolet)">
+      <animate attributeName="width" values="0;365;365" keyTimes="0;0.4;1" dur="3.6s" fill="freeze" />
+    </rect>
+  </g>
+
+  <g transform="translate(500, 188)">
+    <rect width="448" height="104" rx="12" fill="#111827" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="424" cy="24" r="4" fill="#fbbf24">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite" />
+    </circle>
+    <text x="18" y="29" fill="#fbbf24" font-size="13" font-weight="700">#04  IronGate</text>
+    <text x="18" y="52" fill="#e5e7eb" font-size="12">Zero-dependency Rust MCP Firewall &amp; Inspector</text>
+    <text x="18" y="72" fill="#94a3b8" font-size="11">Policy engine · Secret redaction · Audit events</text>
+    <rect x="18" y="84" width="412" height="5" rx="2.5" fill="#1f2937" />
+    <rect x="18" y="84" width="335" height="5" rx="2.5" fill="url(#gAmber)">
+      <animate attributeName="width" values="0;335;335" keyTimes="0;0.4;1" dur="3.8s" fill="freeze" />
+    </rect>
+  </g>
+
+  <!-- Row 3: #5 SpectreShield, #6 NanoContainer, #7 glassparse-ai -->
+  <g transform="translate(32, 308)">
+    <rect width="292" height="98" rx="12" fill="#111827" stroke="#334155" stroke-width="1.2" />
+    <text x="16" y="28" fill="#38bdf8" font-size="13" font-weight="700">#05  SpectreShield</text>
+    <text x="16" y="50" fill="#e5e7eb" font-size="11.5">eBPF EDR &amp; Threat Intel</text>
+    <text x="16" y="70" fill="#64748b" font-size="11">Go · Linux kernel sensors</text>
+    <rect x="16" y="80" width="260" height="4" rx="2" fill="#1f2937" />
+    <rect x="16" y="80" width="215" height="4" rx="2" fill="#38bdf8">
+      <animate attributeName="width" values="0;215;215" keyTimes="0;0.45;1" dur="4s" fill="freeze" />
+    </rect>
+  </g>
+
+  <g transform="translate(344, 308)">
+    <rect width="292" height="98" rx="12" fill="#111827" stroke="#334155" stroke-width="1.2" />
+    <text x="16" y="28" fill="#34d399" font-size="13" font-weight="700">#06  NanoContainer</text>
+    <text x="16" y="50" fill="#e5e7eb" font-size="11.5">Linux Container Runtime</text>
+    <text x="16" y="70" fill="#64748b" font-size="11">Go · WebTerminal · Scanner</text>
+    <rect x="16" y="80" width="260" height="4" rx="2" fill="#1f2937" />
+    <rect x="16" y="80" width="198" height="4" rx="2" fill="#10b981">
+      <animate attributeName="width" values="0;198;198" keyTimes="0;0.45;1" dur="4.2s" fill="freeze" />
+    </rect>
+  </g>
+
+  <g transform="translate(656, 308)">
+    <rect width="292" height="98" rx="12" fill="#111827" stroke="#334155" stroke-width="1.2" />
+    <text x="16" y="28" fill="#c084fc" font-size="13" font-weight="700">#07  glassparse-ai</text>
+    <text x="16" y="50" fill="#e5e7eb" font-size="11.5">LLM-Ready Web Scraper</text>
+    <text x="16" y="70" fill="#64748b" font-size="11">Go · Clean Markdown / RAG</text>
+    <rect x="16" y="80" width="260" height="4" rx="2" fill="#1f2937" />
+    <rect x="16" y="80" width="185" height="4" rx="2" fill="#a855f7">
+      <animate attributeName="width" values="0;185;185" keyTimes="0;0.45;1" dur="4.4s" fill="freeze" />
+    </rect>
+  </g>
+</svg>
